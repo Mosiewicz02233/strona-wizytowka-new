@@ -8,7 +8,7 @@ export function About() {
           <div className="md:col-span-2">
             <div className="relative aspect-[4/5] rounded-3xl glass-strong overflow-hidden group">
               <img
-                src={michalPhoto.url}
+                src={michalPhoto}
                 alt="Michał Moskal — web designer i web developer"
                 loading="lazy"
                 className="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-[1.03]"
