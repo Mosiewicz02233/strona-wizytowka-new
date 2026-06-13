@@ -33,7 +33,7 @@ export function Navbar() {
         >
           <a href="#top" className="flex items-center gap-2 font-display font-semibold text-lg">
             <span className="inline-block size-2 rounded-full bg-accent shadow-[0_0_16px_var(--color-accent)]" />
-            Michał<span className="text-muted-foreground">Moskal</span>
+            MM WebStudio<span className="text-muted-foreground"></span>
           </a>
 
           <ul className="hidden md:flex items-center gap-7 text-sm text-muted-foreground">

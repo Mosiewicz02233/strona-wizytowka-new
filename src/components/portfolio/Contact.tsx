@@ -24,9 +24,9 @@ export function Contact() {
               </p>
 
               <div className="mt-8 space-y-3 text-sm">
-                <a href="mailto:kontakt@michalmoskal.pl" className="flex items-center gap-3 text-foreground hover:text-gradient">
+                <a href="mailto:kontakt@mmwebstudio.pl" className="flex items-center gap-3 text-foreground hover:text-gradient">
                   <span className="size-9 glass rounded-full flex items-center justify-center">✉</span>
-                  kontakt@michalmoskal.pl
+                  kontakt@mmwebstudio.pl
                 </a>
                 <div className="flex items-center gap-3 text-muted-foreground">
                   <span className="size-9 glass rounded-full flex items-center justify-center">⌖</span>
